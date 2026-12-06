@@ -1,0 +1,3 @@
+location            = "centralindia"
+resource_group_name = "rg-hub-dev"
+hub_vnet_address_space = ["10.10.0.0/16"]
